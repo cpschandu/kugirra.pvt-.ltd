@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kugirra-The catalogue</title>
+    <style>
+        table,
+        tr,
+        td,
+        th,
+        tfoot {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1> Kugirra.pvt.Ltd</h1>
+        <!-- <p><em>Wear the kugirra .Live the Sreat</em></p> -->
+        <nav>
+            <ul>
+                <li><a href="lec8 class HOME .html">Home</a></li>
+                <li><a href="PRODUCTSlec8.html">products</a></li>
+                <li><a href="PRODUCTS DETAILS  lec8 .html">Product details</a> </li>
+                <li><a href="lec8 CONTACTS.html">Contact</a></li>
+                <li><a id="carts" href="lec8 class HOME .html">Cart(0)</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section id="catalogue">
+            <h2> The Catalogue</h2>
+            <p>
+                Fresh drop every Friday. <strong>Limited stock. No restocks. </strong>Ever.
+            </p>
+            <p>Showing <strong>8 products</strong></p>
+
+        </section>
+
+        <div id="product-layout">
+            <section id="sidebaar">
+                <h2>Filter By </h2>
+                <hr>
+                <h3>
+                    Category
+                </h3>
+                <ul>
+                    <li>
+                        <input type="checkbox">T-Shirt
+                    </li>
+                    <li>
+                        <input type="checkbox">Hoodies
+                    </li>
+                    <li>
+                        <input type="checkbox">Cargo pants
+                    </li>
+                    <li>
+                        <input type="checkbox">Caps
+                    </li>
+                    <li>
+                        <input type="checkbox">Accessories
+                    </li>
+                </ul> <br> <br>
+                <strong>Price Range (&#8377) </strong><br> <br>
+                <label for="">Min</label>
+                <input type="number" placeholder="0"><br>
+                <label for="">Max</label>
+                <input type="number" placeholder="5000"> <br> <br>
+                <strong>Sort By</strong> <br>
+                Most Popular<select name="" id="">
+                    <option value="">Most Popular </option>
+                    <option value="">Price: Low to High</option>
+                    <option value="">Price: High to Low</option>
+                    <option value="">Price:Newest First</option>
+                </select> <br> <br>
+                <button class="btn1">Apply Filter</button> <button class="btn2">Clear All</button> <br> <br>
+            </section>
+
+            <!-- <section id="products">
+                <h2>
+                    All Products
+                </h2>
+                <figure>
+                    <img src="wtshirt faa.jpeg" alt="">
+                    <figcaption>Oversized Drop Tee Vol.3</figcaption> <br>
+                    <h3>Oversized Drop Tee Vol.3 </h3>
+                    <p>category: T- Shirts</p>
+                    <strong>&#8377 799</strong> <s>&#8377 1199</s> <mark>33%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+
+           
+                <figure>
+                    <img src="wblack hoody.jpeg" alt="">
+                    <figcaption>Street Hoodie -Olive</figcaption> <br>
+                    <h3>Street Hoodie -Olive </h3>
+                    <p>category: Hoodie</p>
+                    <strong>&#8377 799</strong> <s>&#8377 1199</s> <mark>33%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+                <figure>
+                    <img src="white cargo.jpeg" alt="">
+                    <figcaption>Utility Cargo-Beige</figcaption> <br>
+                    <h3>Utility Cargo-Beige </h3>
+                    <p>category:Cargo pants</p>
+                    <strong>&#8377 1799</strong> <s>&#8377 2499</s> <mark>28%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+                <figure>
+                    <img src="wcap.jpeg" alt="">
+                    <figcaption>TC-6-Panel Cap -Black</figcaption> <br>
+                    <h3>TC-6-Panel Cap -Black </h3>
+                    <p>category: Caps</p>
+                    <strong>&#8377 499</strong> <s>&#8377 699</s> <mark>28%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+                <figure>
+                    <img src="wtshirt faa.jpeg" alt="">
+                    <figcaption>Oversized Drop Tee Vol.3</figcaption> <br>
+                    <h3>Oversized Drop Tee Vol.3 </h3>
+                    <p>category: T- Shirts</p>
+                    <strong>&#8377 799</strong> <s>&#8377 1199</s> <mark>33%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+
+                <figure>
+                    <img src="wtshirt faa.jpeg" alt="">
+                    <figcaption>Oversized Drop Tee Vol.3</figcaption> <br>
+                    <h3>Oversized Drop Tee Vol.3 </h3>
+                    <p>category: T- Shirts</p>
+                    <strong>&#8377 799</strong> <s>&#8377 1199</s> <mark>33%OFF</mark> <br> <br>
+
+                    <strong>In Stock</strong> <br> <br>
+                    <a href="">View Details</a> <button>Add to cart</button>
+                </figure>
+            </section> -->
+
+
+            <section id="products">
+                <h2>
+                    All Products
+                </h2>
+                <div class="grid">
+                    <article>
+                        <figure>
+                            <img src="w tshirt-3.jpg" alt="">
+                            <figcaption>Oversized Drop Tee Vol.2 </figcaption>
+                        </figure>
+                        <h3>
+                            Oversized Drop Tee Vol.2
+                        </h3>
+                        <p> category: <span>
+                                T-shirt
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;799</strong>&nbsp;<s>&#8377&nbsp;1199</s>
+
+                        <p>
+                            <mark>33% OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">view details </a> <button>Add to cart</button>
+                        </p>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="wblack hoody.jpeg" alt="">
+                            <figcaption>Street Hoddie- Olive </figcaption>
+                        </figure>
+                        <h3>
+                            Street Hodie-Olive
+                        </h3> <br>
+                        <p> category: <span>
+                                Hoodies
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;1499</strong>&nbsp;<s>&#8377&nbsp;1999</s>
+
+                        <p>
+                            <mark>25% OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">view details </a> <button>Add to cart</button>
+                        </p>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="white cargo.jpeg" alt="">
+                            <figcaption> Utility Cargo -Beige</figcaption>
+                        </figure>
+                        <h3>
+                            Utility Cargo -Beige
+                        </h3>
+                        <p> <br>
+                            category:<span>
+                                cargo Pants
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;1299</strong>&nbsp;<s>&#8377&nbsp;1799</s>
+                        <p>
+                            <mark>28%OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">View Details </a> <button>Add to cart </button>
+                        </p>
+
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="cap..1.jpg" alt="">
+                            <figcaption>TC 6-Panel Cap </figcaption>
+                        </figure>
+                        <h3>
+                            TC 6-Panel Cap
+                        </h3>
+                        <p> <br>
+                            category: <span> Caps </span>
+
+
+                        </p>
+                        <p> Price: <strong> &#8377;499</strong> <s>&#8377;699</s>
+
+                        <p>
+                             <mark>28%OFF</mark>
+                        </p>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">View Details </a> <button>Add to cart</button>
+
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="t shirt.jpg" alt="">
+                            <figcaption>Oversized Drop Tee Vol.2 </figcaption>
+                        </figure>
+                        <h3>
+                            Oversized Drop Tee Vol.4
+                        </h3>
+                        <p> category: <span>
+                                T-shirt
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;799</strong>&nbsp;<s>&#8377&nbsp;1199</s>
+
+                        <p>
+                            <mark>33% OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">view details </a> <button>Add to cart</button>
+                        </p>
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="whoddie2.jpg" alt="">
+                            <figcaption>Men's-Hoddie </figcaption>
+                        </figure>
+                        <h3>
+                            Men's-Hoddie
+                        </h3>
+                        <p> category: <span>
+                                Hoodies
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;1499</strong>&nbsp;<s>&#8377&nbsp;1999</s>
+
+                        <p>
+                            <mark>25% OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">view details </a> <button>Add to cart</button>
+                        </p>
+                    </article>
+
+
+                    <article>
+                        <figure>
+                            <img src="wcargo pants 2.jpg" alt="">
+                            <figcaption> Clasic-Cargo</figcaption>
+                        </figure>
+                        <h3>
+                            Clasic-Cargo
+                        </h3> <br>
+                        <p>
+                            category:<span>
+                                cargo Pants
+                            </span>
+
+                        </p>
+                        <p>
+                            price:&nbsp;<strong>&#8377&nbsp;1299</strong>&nbsp;<s>&#8377&nbsp;1799</s>
+                        <p>
+                            <mark>28%OFF</mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">View Details </a> <button>Add to cart </button>
+                        </p>
+
+                    </article>
+
+                    <article>
+                        <figure>
+                            <img src="wcap 2.jpg" alt="">
+                            <figcaption>TC 6-Panel Cap </figcaption>
+                        </figure>
+                        <h3>
+                            London-Cap
+                        </h3>
+                        <p>
+                            category: <span>
+                                Caps
+                            </span>
+
+                        </p>
+                        <p> Price: <strong> &#8377 499 </strong> <s>&#8377 699</s> </p>
+
+
+                        <p>
+                            <mark> 28%OFF </mark>
+                        </p>
+                        <a href="PRODUCTS DETAILS  lec8 .html">View Details </a> <button>Add to cart</button>
+
+                    </article>
+                </div>
+
+
+
+
+            </section>
+
+        </div>
+
+        <section class="best-sellers compare-best-sellers">
+            <h2>
+                Compare Our Bestsellers
+            </h2> <br> <br>
+            <p> Not sure Which to pick? Here is a side-by side breakdown.</p>
+            <table>
+
+                <tr>
+                    <th colspan="4">Product Comparison. Top 3 Picks </th>
+
+                </tr>
+                <tr>
+                    <th>Feature</th>
+                    <th>Drop Tee Vol.3 </th>
+                    <th>Street Hoodie </th>
+                    <th>Utility Cargo</th>
+                </tr>
+                <tr>
+                    <th rowspan="2">Pricing </th>
+                    <td>&#8377 799</td>
+                    <td>&#8377 1499</td>
+                    <td>&#8377 1799</td>
+                </tr>
+                <tr>
+                    <td><s>&#8377 1199</s></td>
+                    <td><s>&#8377 1999</s></td>
+                    <td><s>&#8377 2499</s></td>
+                </tr>
+                <tr>
+                    <th>Material </th>
+                    <td>100% Cotton</td>
+                    <td>80% Cotton,20% polyester</td>
+                    <td>100% Cotton Twill</td>
+                </tr>
+                <tr>
+                    <th>Available Sizes</th>
+                    <td>S,M,L,XL,XXL</td>
+                    <td>S,M,L,XL</td>
+                    <td>28,30,32,34,36</td>
+                </tr>
+                <tr>
+                    <th>Rating</th>
+                    <td>&#9733 &#9733 &#9733 &#9733 &#9733 4.9</td>
+                    <td>&#9733 &#9733 &#9733 &#9733 &#9734 4.7</td>
+                    <td>&#9733 &#9733 &#9733 &#9733 &#9734 4.6 </td>
+                </tr>
+                <tr>
+                    <th>Free DElivery </th>
+                    <td>yes (above &#8377 499) </td>
+                    <td>yes (above &#8377 499)</td>
+                    <td>yes (above &#8377 499)</td>
+                </tr>
+                <tr>
+                    <th>Best For </th>
+                    <td>Every Day Wear</td>
+                    <td>Winter& layering </td>
+                    <td>Street & utility style</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <h3> &copy 2026 Kugirra.pvt.Ltd. Since 2026. All rights reserved </h3> <br>
+
+        <p>
+
+            <em>
+                Wear the Kugirra : Live the street
+            </em>
+        </p>
+        <nav>
+            <ul>
+                <li><a href="lec8 class HOME .html"> Home</a> </li>
+                <li> <a href="PRODUCTSlec8.html"> Product </a></li>
+                <li><a href="lec8 CONTACTS.html"> Contact</a> </li>
+                <li><a href="PRODUCTS DETAILS  lec8 .html"> Privacy & Policy</a></li>
+                <li><a href="PRODUCTS DETAILS  lec8 .html"> Terms & Conditions </a></li>
+            </ul>
+        </nav>
+        <p>
+            <a href="">Instagram </a>
+            &nbsp;|&nbsp;
+            <a href="">Twitter </a>
+            &nbsp;|&nbsp;
+            <a href="">Youtube</a>
+        </p>
+    </footer>
+
+
+</body>
+
+</html>
